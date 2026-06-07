@@ -1,0 +1,67 @@
+import { DiscoverItem } from '@/types/models';
+
+export const DISCOVER_ITEMS: DiscoverItem[] = [
+  {
+    id: 'dv1',
+    uri: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800&q=80',
+    height: 240,
+    ownerName: 'Alex Mercer',
+    albumName: 'Concrete Studies',
+    topicTag: 'architect',
+  },
+  {
+    id: 'dv2',
+    uri: 'https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&q=80',
+    height: 200,
+    ownerName: 'Jordan Hale',
+    albumName: 'Night Stock',
+    topicTag: 'cinematic',
+  },
+  {
+    id: 'dv3',
+    uri: 'https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&q=80',
+    height: 280,
+    ownerName: 'Iris Park',
+    albumName: 'Departures',
+    topicTag: 'firstframe',
+  },
+  {
+    id: 'dv4',
+    uri: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80',
+    height: 180,
+    ownerName: 'Mira Devon',
+    albumName: 'Morning Rituals',
+    topicTag: 'slowliving',
+  },
+  {
+    id: 'dv5',
+    uri: 'https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80',
+    height: 220,
+    ownerName: 'Lena Rao',
+    albumName: 'Paper Trails',
+    topicTag: 'archive',
+  },
+  {
+    id: 'dv6',
+    uri: 'https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=800&q=80',
+    height: 260,
+    ownerName: 'Theo West',
+    albumName: 'Session Notes',
+    topicTag: 'studio',
+  },
+  {
+    id: 'dv7',
+    uri: 'https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=800&q=80',
+    height: 190,
+    ownerName: 'Sasha Kim',
+    albumName: 'Vertical City',
+    topicTag: 'architect',
+  },
+  {
+    id: 'dv8',
+    uri: 'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80',
+    height: 250,
+    ownerName: 'Noah Chen',
+    albumName: 'Lantern Light',
+  },
+];

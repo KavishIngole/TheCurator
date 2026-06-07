@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "The Curator",
+    "slug": "the-curator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#000000",
+    "ios": {
+      "bundleIdentifier": "com.thecurator.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.thecurator.app"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The Curator needs access to your photos so you can add them to your private albums."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
